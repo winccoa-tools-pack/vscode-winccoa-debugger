@@ -54,14 +54,10 @@ Use Actions → **Create Release Branch + PR**:
 - It generates a `CHANGELOG.md` entry for the new version
 - It opens a PR to `main`
 
-The changelog entry is generated from git commit messages. You can also run it locally:
-
-- `npm run generate:changelog` (prints the entry)
-- `npm run generate:changelog:write` (inserts it into `CHANGELOG.md`)
-
-For GitHub Actions, a local action is available:
-
-- `.github/actions/generate-changelog`
+The changelog entry is generated from git commit messages by the org action
+`winccoa-tools-pack/.github/.github/actions/generate-changelog`. The release-heading
+check in CI uses `winccoa-tools-pack/.github/.github/actions/check-changelog-version`.
+There are no repository-local copies of these scripts.
 
 ## Pre-release + release pipeline
 
